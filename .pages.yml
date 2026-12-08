@@ -1,0 +1,244 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: site_content
+    label: RENE Sports İçeriği (TR / EN)
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: contact
+        label: İletişim, Form ve Analitik
+        type: object
+        fields:
+          - name: email
+            label: Kurumsal E-posta
+            type: string
+            required: true
+          - name: phone
+            label: Telefon
+            type: string
+            required: true
+          - name: ga4Id
+            label: Google Analytics 4 Kimliği (G-XXXXXXXXXX)
+            type: string
+          - name: web3formsKey
+            label: Web3Forms Erişim Anahtarı (Form Maili)
+            type: string
+
+      - name: images
+        label: Görseller
+        type: object
+        fields:
+          - name: hero
+            label: Ana Görsel (Stadyum Tüneli)
+            type: image
+          - name: aboutTeam
+            label: Hakkımızda Görseli (Takım Oyunu)
+            type: image
+          - name: whatFabric
+            label: Faaliyet Alanları Görseli (Teknik Kumaş)
+            type: image
+          - name: visionRunner
+            label: Vizyon Görseli (Atletizm Pisti)
+            type: image
+
+      - name: tr
+        label: Türkçe İçerik (TR)
+        type: object
+        fields:
+          - name: heroTitle
+            label: Ana Başlık
+            type: string
+          - name: heroLead
+            label: Ana Alt Metin
+            type: string
+          - name: heroCaption
+            label: Ana Görsel Açıklaması
+            type: string
+          - name: reneP1
+            label: RENE Hikayesi Paragraf 1
+            type: text
+          - name: reneP2
+            label: RENE Hikayesi Paragraf 2
+            type: text
+          - name: reneP3
+            label: RENE Hikayesi Paragraf 3
+            type: text
+          - name: reneP4
+            label: RENE Hikayesi Paragraf 4
+            type: text
+          - name: reneP5
+            label: RENE Hikayesi Paragraf 5
+            type: text
+          - name: aboutCaptionTeam
+            label: Takım Görseli Açıklaması
+            type: string
+          - name: aboutHeading
+            label: Hakkımızda Başlığı
+            type: string
+          - name: aboutP1
+            label: Hakkımızda Paragraf 1
+            type: text
+          - name: aboutP2
+            label: Hakkımızda Paragraf 2
+            type: text
+          - name: aboutP3
+            label: Hakkımızda Paragraf 3
+            type: text
+          - name: aboutP4
+            label: Hakkımızda Paragraf 4
+            type: text
+          - name: whatHeading
+            label: Faaliyet Alanları Başlığı
+            type: string
+          - name: whatLead
+            label: Faaliyet Alanları Alt Metin
+            type: string
+          - name: whatCaptionFabric
+            label: Kumaş Görseli Açıklaması
+            type: string
+          - name: activities
+            label: Faaliyet Alanları Listesi (8 Madde)
+            type: string
+            list: true
+          - name: visionHeading
+            label: Vizyon Başlığı
+            type: string
+          - name: visionP1
+            label: Vizyon Paragraf 1
+            type: text
+          - name: visionP2
+            label: Vizyon Paragraf 2
+            type: text
+          - name: visionCaption
+            label: Vizyon Görseli Açıklaması
+            type: string
+          - name: philosophyHeading
+            label: Felsefemiz Başlığı
+            type: string
+          - name: philosophyQuote
+            label: Felsefe Alıntısı
+            type: text
+          - name: philosophySub
+            label: Felsefe Alt Satır
+            type: string
+          - name: valuesHeading
+            label: Değerler Başlığı
+            type: string
+          - name: valuesLead
+            label: Değerler Alt Metni
+            type: string
+          - name: contactHeading
+            label: İletişim Başlığı
+            type: string
+          - name: contactLead
+            label: İletişim Alt Metni
+            type: string
+          - name: contactBase
+            label: Merkez Bilgisi
+            type: string
+          - name: footerStatement
+            label: Alt Bilgi Sloganı
+            type: string
+
+      - name: en
+        label: İngilizce İçerik (EN)
+        type: object
+        fields:
+          - name: heroTitle
+            label: Hero Title
+            type: string
+          - name: heroLead
+            label: Hero Lead
+            type: string
+          - name: heroCaption
+            label: Hero Image Caption
+            type: string
+          - name: reneP1
+            label: RENE Story Paragraph 1
+            type: text
+          - name: reneP2
+            label: RENE Story Paragraph 2
+            type: text
+          - name: reneP3
+            label: RENE Story Paragraph 3
+            type: text
+          - name: reneP4
+            label: RENE Story Paragraph 4
+            type: text
+          - name: reneP5
+            label: RENE Story Paragraph 5
+            type: text
+          - name: aboutCaptionTeam
+            label: Team Image Caption
+            type: string
+          - name: aboutHeading
+            label: About Heading
+            type: string
+          - name: aboutP1
+            label: About Paragraph 1
+            type: text
+          - name: aboutP2
+            label: About Paragraph 2
+            type: text
+          - name: aboutP3
+            label: About Paragraph 3
+            type: text
+          - name: aboutP4
+            label: About Paragraph 4
+            type: text
+          - name: whatHeading
+            label: What We Do Heading
+            type: string
+          - name: whatLead
+            label: What We Do Lead
+            type: string
+          - name: whatCaptionFabric
+            label: Fabric Image Caption
+            type: string
+          - name: activities
+            label: Activities List (8 Items)
+            type: string
+            list: true
+          - name: visionHeading
+            label: Vision Heading
+            type: string
+          - name: visionP1
+            label: Vision Paragraph 1
+            type: text
+          - name: visionP2
+            label: Vision Paragraph 2
+            type: text
+          - name: visionCaption
+            label: Vision Image Caption
+            type: string
+          - name: philosophyHeading
+            label: Philosophy Heading
+            type: string
+          - name: philosophyQuote
+            label: Philosophy Quote
+            type: text
+          - name: philosophySub
+            label: Philosophy Subtitle
+            type: string
+          - name: valuesHeading
+            label: Values Heading
+            type: string
+          - name: valuesLead
+            label: Values Lead
+            type: string
+          - name: contactHeading
+            label: Contact Heading
+            type: string
+          - name: contactLead
+            label: Contact Lead
+            type: string
+          - name: contactBase
+            label: Base Location
+            type: string
+          - name: footerStatement
+            label: Footer Statement
+            type: string
